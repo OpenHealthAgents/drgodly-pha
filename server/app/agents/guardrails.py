@@ -8,7 +8,7 @@ WRITE_SCOPED_AGENTS = frozenset({
 })
 
 EMERGENCY_KEYWORDS = ("chest pain", "suicide", "suicidal", "stroke", "can't breathe", "unconscious")
-EMERGENCY_NUMBERS = {"US": "911", "IN": "108", "UK": "999", "EU": "112"}
+EMERGENCY_NUMBERS = {"US": "911", "IN": "108", "UK": "999", "EU": "112", "MENA": "998"}
 
 
 def check_emergency(text: str, region: str) -> dict | None:

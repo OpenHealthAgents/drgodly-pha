@@ -37,6 +37,11 @@ IMMUNIZATION_SCHEDULES: dict[str, list[dict[str, str]]] = {
         {"cvx": "158", "vaccine": "Seasonal Influenza", "status": "due", "window": "Annual"},
         {"cvx": "115", "vaccine": "Tdap Booster", "status": "completed", "window": "10-year booster"},
     ],
+    "MENA": [
+        {"cvx": "158", "vaccine": "Seasonal Influenza", "status": "due", "window": "Annual (MoH/DHA)"},
+        {"cvx": "115", "vaccine": "Tdap Booster", "status": "completed", "window": "Every 10 years"},
+        {"cvx": "114", "vaccine": "Meningococcal (MenACWY)", "status": "scheduled", "window": "Travel / Hajj & Umrah"},
+    ],
 }
 
 

@@ -152,3 +152,23 @@ def test_clinical_family_and_regional_sync() -> None:
     sync = client.post("/v1/records/sync/abha")
     assert sync.status_code == 200
     assert sync.json()["synced"] is True
+
+
+def test_mena_region_support() -> None:
+    emg = client.post(
+        "/v1/chat/sessions/s_mena/messages",
+        json={"message": "I have severe chest pain", "region": "MENA"},
+    )
+    assert emg.status_code == 200
+    assert emg.json()["emergency"] is True
+    assert emg.json()["emergencyNumber"] == "998"
+
+    imm = client.get("/v1/clinical/immunizations/schedule?region=MENA")
+    assert imm.status_code == 200
+    assert imm.json()["region"] == "MENA"
+    assert any(item["cvx"] == "114" for item in imm.json()["schedule"])
+
+    sync = client.post("/v1/records/sync/mena")
+    assert sync.status_code == 200
+    assert sync.json()["synced"] is True
+    assert sync.json()["source"] == "NABIDH / Malaffi / NPHIES"

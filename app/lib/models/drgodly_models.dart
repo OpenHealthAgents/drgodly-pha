@@ -4,7 +4,8 @@ enum DrGodlyRegion {
   usGlobal('US / Global', 'US', '911', 'PPO / HSA-FSA'),
   inAbha('IN / ABHA', 'IN', '108', 'ABHA / Cashless TPA'),
   ukNhs('UK / NHS', 'UK', '999', 'NHS / Private'),
-  euEhic('EU / EHIC', 'EU', '112', 'EHIC / Regional');
+  euEhic('EU / EHIC', 'EU', '112', 'EHIC / Regional'),
+  mena('MENA / HIE', 'MENA', '998', 'DHA / Thiqa / Insurance');
 
   const DrGodlyRegion(
     this.label,

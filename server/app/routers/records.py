@@ -441,6 +441,7 @@ async def sync_regional_emr(
         "mychart": "SMART on FHIR / MyChart",
         "nhs": "NHS App GP Connect",
         "eu": "EU Patient Summary (IPS)",
+        "mena": "NABIDH / Malaffi / NPHIES",
     }
     label = source_labels.get(source_norm, source.upper())
     rec_id = f"sync_{source_norm}_{int(time.time() * 1000)}"

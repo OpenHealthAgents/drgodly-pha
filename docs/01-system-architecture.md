@@ -247,6 +247,7 @@ Region state is managed centrally in Flutter via `regionConfigProvider` (`DrGodl
 | `DrGodlyRegion.inAbha` | `IN` | `IN / ABHA` | `108` | `ABHA / Cashless TPA` | `mg/dL` | `ABHA / ABDM HIE` |
 | `DrGodlyRegion.ukNhs` | `UK` | `UK / NHS` | `999` | `NHS / Private` | `mmol/L` | `NHS App GP Connect` |
 | `DrGodlyRegion.euEhic` | `EU` | `EU / EHIC` | `112` | `EHIC / Regional` | `mmol/L` | `EU Patient Summary` |
+| `DrGodlyRegion.mena` | `MENA` | `MENA / HIE` | `998` | `DHA / Thiqa / Insurance` | `mmol/L` | `NABIDH / Malaffi / NPHIES` |
 
 ---
 

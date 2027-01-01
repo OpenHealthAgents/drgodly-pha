@@ -65,13 +65,14 @@ Defined in `server/app/routers/records.py` (`CODE_SYSTEM_URIS`):
 | `115` | CVX | Tdap Booster | Seeded Vaccine & Regional Schedules |
 | `20` | CVX | DTaP / 4-in-1 Pre-school Booster | US / UK Immunization Schedules |
 | `10` | CVX | IPV / Polio Booster | IN Immunization Schedule |
+| `114` | CVX | Meningococcal (MenACWY) | MENA Immunization Schedule |
 | `E78.5` | ICD-10 | Mild Dyslipidemia (Controlled) | Seeded Discharge Summary |
 
 ---
 
 ## 3. Clinical Unit Conversions (`RegionConfig`)
 
-Implemented in `app/lib/providers/app_providers.dart`. Canonical baselines are stored in `mg/dL` (`ExtractedBiomarker.mgDlBaseline`) and formatted dynamically when `usesMmolL == true` (`UK`, `EU`):
+Implemented in `app/lib/providers/app_providers.dart`. Canonical baselines are stored in `mg/dL` (`ExtractedBiomarker.mgDlBaseline`) and formatted dynamically when `usesMmolL == true` (`UK`, `EU`, `MENA`):
 
 | Analyte (`conversionKind`) | Formula (`mg/dL` → `mmol/L`) | Rounding | Example (`mg/dL` → `mmol/L`) |
 | --- | --- | --- | --- |
@@ -135,3 +136,6 @@ percentile = max(5, min(95, round(50 * ratio)))
 | `UK` | `20` | 4-in-1 Pre-school Booster | `scheduled` | 3y 4m (NHS) |
 | `EU` | `158` | Seasonal Influenza | `due` | Annual |
 | `EU` | `115` | Tdap Booster | `completed` | 10-year booster |
+| `MENA` | `158` | Seasonal Influenza | `due` | Annual (MoH/DHA) |
+| `MENA` | `115` | Tdap Booster | `completed` | Every 10 years |
+| `MENA` | `114` | Meningococcal (MenACWY) | `scheduled` | Travel / Hajj & Umrah |

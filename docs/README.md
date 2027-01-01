@@ -29,7 +29,7 @@
 | **Persistence** | PostgreSQL 16 (`asyncpg`) in Docker Compose; SQLite (`aiosqlite:///./drgodly_local.db`) locally |
 | **API Surface** | 38 OpenAPI paths under `/` and `/v1/*` (zero duplicate routes) |
 | **Upstream `refer/` Services** | `bezs-iam` (`:5001`), `fhir-server` (`:8000`), `fhir-mcp` (`:8002`), `bezs-filenest` (`:8003`), `bezs-hms` (`:4000`) |
-| **Supported Regions** | `US` (911, `mg/dL`), `IN` (108, `mg/dL`, ABHA/ABDM), `UK` (999, `mmol/L`, NHS), `EU` (112, `mmol/L`, IPS/EHIC) |
+| **Supported Regions** | `US` (911, `mg/dL`), `IN` (108, `mg/dL`, ABHA/ABDM), `UK` (999, `mmol/L`, NHS), `EU` (112, `mmol/L`, IPS/EHIC), `MENA` (998, `mmol/L`, NABIDH/Malaffi/NPHIES) |
 | **Automated Test Status** | Backend: `8/8 pytest` (5.4s) · Flutter: `7/7 widget tests` · `flutter analyze`: 0 issues · Live API E2E: `64/64` (11s) |
 
 ---

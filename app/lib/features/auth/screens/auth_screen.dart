@@ -45,6 +45,8 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
         return 'Continue with NHS Login';
       case DrGodlyRegion.euEhic:
         return 'Continue with EU Digital Identity';
+      case DrGodlyRegion.mena:
+        return 'Continue with UAE PASS / Nafath';
     }
   }
 
@@ -174,16 +176,19 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                     Row(
                       children: [
                         Container(
-                          width: 40,
-                          height: 40,
+                          width: 42,
+                          height: 42,
                           decoration: BoxDecoration(
-                            color: Colors.white.withValues(alpha: 0.2),
-                            shape: BoxShape.circle,
+                            color: Colors.white.withValues(alpha: 0.18),
+                            borderRadius: BorderRadius.circular(12),
+                            border: Border.all(
+                              color: Colors.white.withValues(alpha: 0.35),
+                            ),
                           ),
-                          child: const Icon(
-                            Icons.health_and_safety,
-                            color: Colors.white,
-                            size: 22,
+                          padding: const EdgeInsets.all(6),
+                          child: Image.asset(
+                            'assets/images/drgodly_logo_mark.png',
+                            fit: BoxFit.contain,
                           ),
                         ),
                         const SizedBox(width: 10),

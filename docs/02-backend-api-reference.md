@@ -27,7 +27,7 @@ Complete REST API specification for `drgodly-server` (`server/app/main.py`, base
 | Records | `POST` | `/v1/records/drafts/{draft_id}/confirm` | Translate draft to FHIR R4 resources, run Saga, persist to DB |
 | Records | `GET` | `/v1/records` | List/filter vault records (merges DB + optional FHIR bundle) |
 | Records | `GET` | `/v1/records/export` | Export FHIR R4 `Bundle` (`type: document`) |
-| Records | `POST` | `/v1/records/sync/{source}` | Import regional EMR summary (`abha`, `mychart`, `nhs`, `eu`) |
+| Records | `POST` | `/v1/records/sync/{source}` | Import regional EMR summary (`abha`, `mychart`, `nhs`, `eu`, `mena`) |
 | Records | `GET` | `/v1/records/terminology/search` | Proxy FHIR terminology search (LOINC, SNOMED, ICD-10-CM, RxNorm) |
 | Records | `POST` | `/v1/records/validate` | Proxy FHIR resource validation (`OperationOutcome`) |
 | Manager | `GET` | `/v1/manager/habits` | List persisted habits ordered by `created_at` |

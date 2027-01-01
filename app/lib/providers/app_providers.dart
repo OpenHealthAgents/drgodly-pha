@@ -51,6 +51,13 @@ class RegionConfig {
           syncChipLabel: 'Import EU Patient Summary (FHIR/PDF)',
           syncChipSource: 'EU Patient Summary',
         );
+      case DrGodlyRegion.mena:
+        return RegionConfig(
+          region: region,
+          usesMmolL: true,
+          syncChipLabel: 'Import via NABIDH / Malaffi / NPHIES',
+          syncChipSource: 'NABIDH / Malaffi / NPHIES',
+        );
     }
   }
 

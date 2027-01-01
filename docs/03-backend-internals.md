@@ -141,7 +141,7 @@ Because `refer/fhir-server` does not expose atomic FHIR transaction `Bundle` wri
 ### 6.1 Emergency Short-Circuit (`check_emergency`)
 - Scans `text.lower()` for substrings in:
   `("chest pain", "suicide", "suicidal", "stroke", "can't breathe", "unconscious")`.
-- Maps region (`region.upper()`) via `EMERGENCY_NUMBERS`: `US → 911`, `IN → 108`, `UK → 999`, `EU → 112` (defaults to `911`).
+- Maps region (`region.upper()`) via `EMERGENCY_NUMBERS`: `US → 911`, `IN → 108`, `UK → 999`, `EU → 112`, `MENA → 998` (defaults to `911`).
 - Returns immediately with `agent: "Safety Guard (NeMo Rail)"`, `safetyVerified: true`, `emergency: true`, `emergencyNumber`, and an A2UI directive `{ "type": "emergency", "number": number }`.
 
 ### 6.2 FHIR Write Rail (`assert_fhir_write_allowed`)

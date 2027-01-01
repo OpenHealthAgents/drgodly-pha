@@ -61,6 +61,16 @@ void main() {
     expect(find.text('IN'), findsOneWidget);
     expect(find.textContaining('Call 108 Now'), findsOneWidget);
 
+    // Switch region to MENA -> verifies emergency number 998 and badge update.
+    await tester.tap(find.byIcon(Icons.person).first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.textContaining('MENA / HIE'));
+    await tester.pumpAndSettle();
+
+    expect(tester.takeException(), isNull);
+    expect(find.text('MENA'), findsOneWidget);
+    expect(find.textContaining('Call 998 Now'), findsOneWidget);
+
     // Open Onboarding from Profile -> starts at Step 1 of 3 and completes cleanly.
     await tester.tap(find.byIcon(Icons.person).first);
     await tester.pumpAndSettle();
